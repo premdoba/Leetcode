@@ -43,6 +43,7 @@
 | [0169-majority-element](https://github.com/premdoba/Leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/premdoba/Leetcode/tree/master/0189-rotate-array) |
 | [0238-product-of-array-except-self](https://github.com/premdoba/Leetcode/tree/master/0238-product-of-array-except-self) |
+| [0274-h-index](https://github.com/premdoba/Leetcode/tree/master/0274-h-index) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/premdoba/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/premdoba/Leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0882-peak-index-in-a-mountain-array](https://github.com/premdoba/Leetcode/tree/master/0882-peak-index-in-a-mountain-array) |
@@ -123,6 +124,7 @@
 | [0075-sort-colors](https://github.com/premdoba/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/premdoba/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/premdoba/Leetcode/tree/master/0169-majority-element) |
+| [0274-h-index](https://github.com/premdoba/Leetcode/tree/master/0274-h-index) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/premdoba/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/premdoba/Leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1256-rank-transform-of-an-array](https://github.com/premdoba/Leetcode/tree/master/1256-rank-transform-of-an-array) |
@@ -196,4 +198,8 @@
 |  |
 | ------- |
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/premdoba/Leetcode/tree/master/2349-check-if-there-is-a-valid-parentheses-string-path) |
+## Counting Sort
+|  |
+| ------- |
+| [0274-h-index](https://github.com/premdoba/Leetcode/tree/master/0274-h-index) |
 <!---LeetCode Topics End-->
