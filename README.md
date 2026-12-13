@@ -72,6 +72,7 @@
 | [0049-group-anagrams](https://github.com/premdoba/Leetcode/tree/master/0049-group-anagrams) |
 | [0443-string-compression](https://github.com/premdoba/Leetcode/tree/master/0443-string-compression) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/premdoba/Leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
+| [1844-replace-all-digits-with-characters](https://github.com/premdoba/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/premdoba/Leetcode/tree/master/2021-remove-all-occurrences-of-a-substring) |
 | [3636-check-balanced-string](https://github.com/premdoba/Leetcode/tree/master/3636-check-balanced-string) |
 ## Depth-First Search
