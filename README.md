@@ -57,6 +57,7 @@
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/premdoba/Leetcode/tree/master/2349-check-if-there-is-a-valid-parentheses-string-path) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/premdoba/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3227-find-missing-and-repeated-values](https://github.com/premdoba/Leetcode/tree/master/3227-find-missing-and-repeated-values) |
+| [3248-snake-in-matrix](https://github.com/premdoba/Leetcode/tree/master/3248-snake-in-matrix) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/premdoba/Leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Dynamic Programming
 |  |
@@ -83,6 +84,7 @@
 | [0557-reverse-words-in-a-string-iii](https://github.com/premdoba/Leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [1844-replace-all-digits-with-characters](https://github.com/premdoba/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/premdoba/Leetcode/tree/master/2021-remove-all-occurrences-of-a-substring) |
+| [3248-snake-in-matrix](https://github.com/premdoba/Leetcode/tree/master/3248-snake-in-matrix) |
 | [3636-check-balanced-string](https://github.com/premdoba/Leetcode/tree/master/3636-check-balanced-string) |
 ## Depth-First Search
 |  |
@@ -158,6 +160,7 @@
 | ------- |
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/premdoba/Leetcode/tree/master/2021-remove-all-occurrences-of-a-substring) |
 | [2265-partition-array-according-to-given-pivot](https://github.com/premdoba/Leetcode/tree/master/2265-partition-array-according-to-given-pivot) |
+| [3248-snake-in-matrix](https://github.com/premdoba/Leetcode/tree/master/3248-snake-in-matrix) |
 ## Enumeration
 |  |
 | ------- |
