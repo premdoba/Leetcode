@@ -52,6 +52,7 @@
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/premdoba/Leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0882-peak-index-in-a-mountain-array](https://github.com/premdoba/Leetcode/tree/master/0882-peak-index-in-a-mountain-array) |
 | [1256-rank-transform-of-an-array](https://github.com/premdoba/Leetcode/tree/master/1256-rank-transform-of-an-array) |
+| [1817-finding-the-users-active-minutes](https://github.com/premdoba/Leetcode/tree/master/1817-finding-the-users-active-minutes) |
 | [2248-minimum-cost-of-buying-candies-with-discount](https://github.com/premdoba/Leetcode/tree/master/2248-minimum-cost-of-buying-candies-with-discount) |
 | [2265-partition-array-according-to-given-pivot](https://github.com/premdoba/Leetcode/tree/master/2265-partition-array-according-to-given-pivot) |
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/premdoba/Leetcode/tree/master/2349-check-if-there-is-a-valid-parentheses-string-path) |
@@ -129,6 +130,7 @@
 | [0169-majority-element](https://github.com/premdoba/Leetcode/tree/master/0169-majority-element) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/premdoba/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1256-rank-transform-of-an-array](https://github.com/premdoba/Leetcode/tree/master/1256-rank-transform-of-an-array) |
+| [1817-finding-the-users-active-minutes](https://github.com/premdoba/Leetcode/tree/master/1817-finding-the-users-active-minutes) |
 | [3227-find-missing-and-repeated-values](https://github.com/premdoba/Leetcode/tree/master/3227-find-missing-and-repeated-values) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/premdoba/Leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Sorting
