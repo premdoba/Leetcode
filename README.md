@@ -58,6 +58,7 @@
 | [2265-partition-array-according-to-given-pivot](https://github.com/premdoba/Leetcode/tree/master/2265-partition-array-according-to-given-pivot) |
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/premdoba/Leetcode/tree/master/2349-check-if-there-is-a-valid-parentheses-string-path) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/premdoba/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2789-largest-element-in-an-array-after-merge-operations](https://github.com/premdoba/Leetcode/tree/master/2789-largest-element-in-an-array-after-merge-operations) |
 | [2960-count-tested-devices-after-test-operations](https://github.com/premdoba/Leetcode/tree/master/2960-count-tested-devices-after-test-operations) |
 | [3227-find-missing-and-repeated-values](https://github.com/premdoba/Leetcode/tree/master/3227-find-missing-and-repeated-values) |
 | [3248-snake-in-matrix](https://github.com/premdoba/Leetcode/tree/master/3248-snake-in-matrix) |
@@ -78,6 +79,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/premdoba/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [1903-largest-odd-number-in-string](https://github.com/premdoba/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [2248-minimum-cost-of-buying-candies-with-discount](https://github.com/premdoba/Leetcode/tree/master/2248-minimum-cost-of-buying-candies-with-discount) |
+| [2789-largest-element-in-an-array-after-merge-operations](https://github.com/premdoba/Leetcode/tree/master/2789-largest-element-in-an-array-after-merge-operations) |
 | [3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k](https://github.com/premdoba/Leetcode/tree/master/3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k) |
 ## String
 |  |
