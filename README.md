@@ -57,6 +57,7 @@
 | [2248-minimum-cost-of-buying-candies-with-discount](https://github.com/premdoba/Leetcode/tree/master/2248-minimum-cost-of-buying-candies-with-discount) |
 | [2265-partition-array-according-to-given-pivot](https://github.com/premdoba/Leetcode/tree/master/2265-partition-array-according-to-given-pivot) |
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/premdoba/Leetcode/tree/master/2349-check-if-there-is-a-valid-parentheses-string-path) |
+| [2364-count-number-of-bad-pairs](https://github.com/premdoba/Leetcode/tree/master/2364-count-number-of-bad-pairs) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/premdoba/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2789-largest-element-in-an-array-after-merge-operations](https://github.com/premdoba/Leetcode/tree/master/2789-largest-element-in-an-array-after-merge-operations) |
 | [2960-count-tested-devices-after-test-operations](https://github.com/premdoba/Leetcode/tree/master/2960-count-tested-devices-after-test-operations) |
@@ -109,6 +110,7 @@
 | [0670-maximum-swap](https://github.com/premdoba/Leetcode/tree/master/0670-maximum-swap) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/premdoba/Leetcode/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1903-largest-odd-number-in-string](https://github.com/premdoba/Leetcode/tree/master/1903-largest-odd-number-in-string) |
+| [2364-count-number-of-bad-pairs](https://github.com/premdoba/Leetcode/tree/master/2364-count-number-of-bad-pairs) |
 | [3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k](https://github.com/premdoba/Leetcode/tree/master/3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k) |
 | [3227-find-missing-and-repeated-values](https://github.com/premdoba/Leetcode/tree/master/3227-find-missing-and-repeated-values) |
 | [3626-smallest-divisible-digit-product-i](https://github.com/premdoba/Leetcode/tree/master/3626-smallest-divisible-digit-product-i) |
@@ -137,6 +139,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/premdoba/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1256-rank-transform-of-an-array](https://github.com/premdoba/Leetcode/tree/master/1256-rank-transform-of-an-array) |
 | [1817-finding-the-users-active-minutes](https://github.com/premdoba/Leetcode/tree/master/1817-finding-the-users-active-minutes) |
+| [2364-count-number-of-bad-pairs](https://github.com/premdoba/Leetcode/tree/master/2364-count-number-of-bad-pairs) |
 | [3227-find-missing-and-repeated-values](https://github.com/premdoba/Leetcode/tree/master/3227-find-missing-and-repeated-values) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/premdoba/Leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Sorting
@@ -194,6 +197,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/premdoba/Leetcode/tree/master/0169-majority-element) |
+| [2364-count-number-of-bad-pairs](https://github.com/premdoba/Leetcode/tree/master/2364-count-number-of-bad-pairs) |
 | [2960-count-tested-devices-after-test-operations](https://github.com/premdoba/Leetcode/tree/master/2960-count-tested-devices-after-test-operations) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
