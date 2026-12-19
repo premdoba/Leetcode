@@ -1,16 +1,13 @@
 class Solution {
 public:
     bool reportSpam(vector<string>& message, vector<string>& bannedWords) {
-        unordered_map<string, int> mp;
-        for (int i=0; i<bannedWords.size(); i++) {
-            mp[bannedWords[i]] = 2;
-        }
-        int check = 0;
-        for (int i=0; i<message.size(); i++) {
-            if (mp[message[i]] == 2) {
-                check++;
+        unordered_set<string> banned(bannedWords.begin(), bannedWords.end());
+        int count = 0;
+        for (const string& word : message) {
+            if (banned.count(word)) {
+                if (++count >= 2) return true;
             }
         }
-        return check >= 2;
+        return false;
     }
 };
