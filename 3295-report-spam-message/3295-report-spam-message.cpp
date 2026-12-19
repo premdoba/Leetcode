@@ -5,7 +5,8 @@ public:
         int count = 0;
         for (const string& word : message) {
             if (banned.count(word)) {
-                if (++count >= 2) return true;
+                if (++count >= 2) 
+                    return true;
             }
         }
         return false;
