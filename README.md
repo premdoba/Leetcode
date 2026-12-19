@@ -64,6 +64,7 @@
 | [2960-count-tested-devices-after-test-operations](https://github.com/premdoba/Leetcode/tree/master/2960-count-tested-devices-after-test-operations) |
 | [3227-find-missing-and-repeated-values](https://github.com/premdoba/Leetcode/tree/master/3227-find-missing-and-repeated-values) |
 | [3248-snake-in-matrix](https://github.com/premdoba/Leetcode/tree/master/3248-snake-in-matrix) |
+| [3295-report-spam-message](https://github.com/premdoba/Leetcode/tree/master/3295-report-spam-message) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/premdoba/Leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Dynamic Programming
 |  |
@@ -96,6 +97,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/premdoba/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/premdoba/Leetcode/tree/master/2021-remove-all-occurrences-of-a-substring) |
 | [3248-snake-in-matrix](https://github.com/premdoba/Leetcode/tree/master/3248-snake-in-matrix) |
+| [3295-report-spam-message](https://github.com/premdoba/Leetcode/tree/master/3295-report-spam-message) |
 | [3636-check-balanced-string](https://github.com/premdoba/Leetcode/tree/master/3636-check-balanced-string) |
 ## Depth-First Search
 |  |
@@ -145,6 +147,7 @@
 | [1817-finding-the-users-active-minutes](https://github.com/premdoba/Leetcode/tree/master/1817-finding-the-users-active-minutes) |
 | [2364-count-number-of-bad-pairs](https://github.com/premdoba/Leetcode/tree/master/2364-count-number-of-bad-pairs) |
 | [3227-find-missing-and-repeated-values](https://github.com/premdoba/Leetcode/tree/master/3227-find-missing-and-repeated-values) |
+| [3295-report-spam-message](https://github.com/premdoba/Leetcode/tree/master/3295-report-spam-message) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/premdoba/Leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Sorting
 |  |
