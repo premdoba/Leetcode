@@ -63,6 +63,7 @@
 | [2778-sum-of-squares-of-special-elements](https://github.com/premdoba/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2789-largest-element-in-an-array-after-merge-operations](https://github.com/premdoba/Leetcode/tree/master/2789-largest-element-in-an-array-after-merge-operations) |
 | [2960-count-tested-devices-after-test-operations](https://github.com/premdoba/Leetcode/tree/master/2960-count-tested-devices-after-test-operations) |
+| [3162-find-the-number-of-good-pairs-i](https://github.com/premdoba/Leetcode/tree/master/3162-find-the-number-of-good-pairs-i) |
 | [3227-find-missing-and-repeated-values](https://github.com/premdoba/Leetcode/tree/master/3227-find-missing-and-repeated-values) |
 | [3248-snake-in-matrix](https://github.com/premdoba/Leetcode/tree/master/3248-snake-in-matrix) |
 | [3295-report-spam-message](https://github.com/premdoba/Leetcode/tree/master/3295-report-spam-message) |
@@ -148,6 +149,7 @@
 | [1256-rank-transform-of-an-array](https://github.com/premdoba/Leetcode/tree/master/1256-rank-transform-of-an-array) |
 | [1817-finding-the-users-active-minutes](https://github.com/premdoba/Leetcode/tree/master/1817-finding-the-users-active-minutes) |
 | [2364-count-number-of-bad-pairs](https://github.com/premdoba/Leetcode/tree/master/2364-count-number-of-bad-pairs) |
+| [3162-find-the-number-of-good-pairs-i](https://github.com/premdoba/Leetcode/tree/master/3162-find-the-number-of-good-pairs-i) |
 | [3227-find-missing-and-repeated-values](https://github.com/premdoba/Leetcode/tree/master/3227-find-missing-and-repeated-values) |
 | [3295-report-spam-message](https://github.com/premdoba/Leetcode/tree/master/3295-report-spam-message) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/premdoba/Leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
