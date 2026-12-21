@@ -60,6 +60,7 @@
 | [2265-partition-array-according-to-given-pivot](https://github.com/premdoba/Leetcode/tree/master/2265-partition-array-according-to-given-pivot) |
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/premdoba/Leetcode/tree/master/2349-check-if-there-is-a-valid-parentheses-string-path) |
 | [2364-count-number-of-bad-pairs](https://github.com/premdoba/Leetcode/tree/master/2364-count-number-of-bad-pairs) |
+| [2446-determine-if-two-events-have-conflict](https://github.com/premdoba/Leetcode/tree/master/2446-determine-if-two-events-have-conflict) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/premdoba/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2789-largest-element-in-an-array-after-merge-operations](https://github.com/premdoba/Leetcode/tree/master/2789-largest-element-in-an-array-after-merge-operations) |
 | [2960-count-tested-devices-after-test-operations](https://github.com/premdoba/Leetcode/tree/master/2960-count-tested-devices-after-test-operations) |
@@ -99,6 +100,7 @@
 | [1903-largest-odd-number-in-string](https://github.com/premdoba/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/premdoba/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/premdoba/Leetcode/tree/master/2021-remove-all-occurrences-of-a-substring) |
+| [2446-determine-if-two-events-have-conflict](https://github.com/premdoba/Leetcode/tree/master/2446-determine-if-two-events-have-conflict) |
 | [3248-snake-in-matrix](https://github.com/premdoba/Leetcode/tree/master/3248-snake-in-matrix) |
 | [3295-report-spam-message](https://github.com/premdoba/Leetcode/tree/master/3295-report-spam-message) |
 | [3636-check-balanced-string](https://github.com/premdoba/Leetcode/tree/master/3636-check-balanced-string) |
