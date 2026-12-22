@@ -54,6 +54,7 @@
 | [0882-peak-index-in-a-mountain-array](https://github.com/premdoba/Leetcode/tree/master/0882-peak-index-in-a-mountain-array) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/premdoba/Leetcode/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1256-rank-transform-of-an-array](https://github.com/premdoba/Leetcode/tree/master/1256-rank-transform-of-an-array) |
+| [1287-element-appearing-more-than-25-in-sorted-array](https://github.com/premdoba/Leetcode/tree/master/1287-element-appearing-more-than-25-in-sorted-array) |
 | [1817-finding-the-users-active-minutes](https://github.com/premdoba/Leetcode/tree/master/1817-finding-the-users-active-minutes) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/premdoba/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2248-minimum-cost-of-buying-candies-with-discount](https://github.com/premdoba/Leetcode/tree/master/2248-minimum-cost-of-buying-candies-with-discount) |
