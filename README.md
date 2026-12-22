@@ -89,6 +89,7 @@
 | [2248-minimum-cost-of-buying-candies-with-discount](https://github.com/premdoba/Leetcode/tree/master/2248-minimum-cost-of-buying-candies-with-discount) |
 | [2789-largest-element-in-an-array-after-merge-operations](https://github.com/premdoba/Leetcode/tree/master/2789-largest-element-in-an-array-after-merge-operations) |
 | [3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k](https://github.com/premdoba/Leetcode/tree/master/3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/premdoba/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
 | ------- |
@@ -103,6 +104,7 @@
 | [2446-determine-if-two-events-have-conflict](https://github.com/premdoba/Leetcode/tree/master/2446-determine-if-two-events-have-conflict) |
 | [3248-snake-in-matrix](https://github.com/premdoba/Leetcode/tree/master/3248-snake-in-matrix) |
 | [3295-report-spam-message](https://github.com/premdoba/Leetcode/tree/master/3295-report-spam-message) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/premdoba/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3636-check-balanced-string](https://github.com/premdoba/Leetcode/tree/master/3636-check-balanced-string) |
 ## Depth-First Search
 |  |
@@ -154,6 +156,7 @@
 | [3162-find-the-number-of-good-pairs-i](https://github.com/premdoba/Leetcode/tree/master/3162-find-the-number-of-good-pairs-i) |
 | [3227-find-missing-and-repeated-values](https://github.com/premdoba/Leetcode/tree/master/3227-find-missing-and-repeated-values) |
 | [3295-report-spam-message](https://github.com/premdoba/Leetcode/tree/master/3295-report-spam-message) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/premdoba/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/premdoba/Leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Sorting
 |  |
@@ -170,6 +173,7 @@
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/premdoba/Leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1256-rank-transform-of-an-array](https://github.com/premdoba/Leetcode/tree/master/1256-rank-transform-of-an-array) |
 | [2248-minimum-cost-of-buying-candies-with-discount](https://github.com/premdoba/Leetcode/tree/master/2248-minimum-cost-of-buying-candies-with-discount) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/premdoba/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3859-maximum-product-of-two-digits](https://github.com/premdoba/Leetcode/tree/master/3859-maximum-product-of-two-digits) |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/premdoba/Leetcode/tree/master/4056-number-of-intersecting-interval-pairs-i) |
 ## Heap (Priority Queue)
@@ -214,6 +218,7 @@
 | [0169-majority-element](https://github.com/premdoba/Leetcode/tree/master/0169-majority-element) |
 | [2364-count-number-of-bad-pairs](https://github.com/premdoba/Leetcode/tree/master/2364-count-number-of-bad-pairs) |
 | [2960-count-tested-devices-after-test-operations](https://github.com/premdoba/Leetcode/tree/master/2960-count-tested-devices-after-test-operations) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/premdoba/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
