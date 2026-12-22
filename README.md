@@ -107,6 +107,7 @@
 | [3295-report-spam-message](https://github.com/premdoba/Leetcode/tree/master/3295-report-spam-message) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/premdoba/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3636-check-balanced-string](https://github.com/premdoba/Leetcode/tree/master/3636-check-balanced-string) |
+| [3931-check-adjacent-digit-differences](https://github.com/premdoba/Leetcode/tree/master/3931-check-adjacent-digit-differences) |
 ## Depth-First Search
 |  |
 | ------- |
