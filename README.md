@@ -98,6 +98,7 @@
 | [0049-group-anagrams](https://github.com/premdoba/Leetcode/tree/master/0049-group-anagrams) |
 | [0443-string-compression](https://github.com/premdoba/Leetcode/tree/master/0443-string-compression) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/premdoba/Leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0686-repeated-string-match](https://github.com/premdoba/Leetcode/tree/master/0686-repeated-string-match) |
 | [1844-replace-all-digits-with-characters](https://github.com/premdoba/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1903-largest-odd-number-in-string](https://github.com/premdoba/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/premdoba/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -273,4 +274,20 @@
 |  |
 | ------- |
 | [1232-check-if-it-is-a-straight-line](https://github.com/premdoba/Leetcode/tree/master/1232-check-if-it-is-a-straight-line) |
+## String Matching
+|  |
+| ------- |
+| [0686-repeated-string-match](https://github.com/premdoba/Leetcode/tree/master/0686-repeated-string-match) |
+## Z Algorithm
+|  |
+| ------- |
+| [0686-repeated-string-match](https://github.com/premdoba/Leetcode/tree/master/0686-repeated-string-match) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0686-repeated-string-match](https://github.com/premdoba/Leetcode/tree/master/0686-repeated-string-match) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0686-repeated-string-match](https://github.com/premdoba/Leetcode/tree/master/0686-repeated-string-match) |
 <!---LeetCode Topics End-->
