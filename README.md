@@ -57,6 +57,7 @@
 | [1287-element-appearing-more-than-25-in-sorted-array](https://github.com/premdoba/Leetcode/tree/master/1287-element-appearing-more-than-25-in-sorted-array) |
 | [1817-finding-the-users-active-minutes](https://github.com/premdoba/Leetcode/tree/master/1817-finding-the-users-active-minutes) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/premdoba/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2150-find-all-lonely-numbers-in-the-array](https://github.com/premdoba/Leetcode/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2248-minimum-cost-of-buying-candies-with-discount](https://github.com/premdoba/Leetcode/tree/master/2248-minimum-cost-of-buying-candies-with-discount) |
 | [2265-partition-array-according-to-given-pivot](https://github.com/premdoba/Leetcode/tree/master/2265-partition-array-according-to-given-pivot) |
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/premdoba/Leetcode/tree/master/2349-check-if-there-is-a-valid-parentheses-string-path) |
@@ -155,6 +156,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/premdoba/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1256-rank-transform-of-an-array](https://github.com/premdoba/Leetcode/tree/master/1256-rank-transform-of-an-array) |
 | [1817-finding-the-users-active-minutes](https://github.com/premdoba/Leetcode/tree/master/1817-finding-the-users-active-minutes) |
+| [2150-find-all-lonely-numbers-in-the-array](https://github.com/premdoba/Leetcode/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2364-count-number-of-bad-pairs](https://github.com/premdoba/Leetcode/tree/master/2364-count-number-of-bad-pairs) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/premdoba/Leetcode/tree/master/3162-find-the-number-of-good-pairs-i) |
 | [3227-find-missing-and-repeated-values](https://github.com/premdoba/Leetcode/tree/master/3227-find-missing-and-repeated-values) |
@@ -219,6 +221,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/premdoba/Leetcode/tree/master/0169-majority-element) |
+| [2150-find-all-lonely-numbers-in-the-array](https://github.com/premdoba/Leetcode/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2364-count-number-of-bad-pairs](https://github.com/premdoba/Leetcode/tree/master/2364-count-number-of-bad-pairs) |
 | [2960-count-tested-devices-after-test-operations](https://github.com/premdoba/Leetcode/tree/master/2960-count-tested-devices-after-test-operations) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/premdoba/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
