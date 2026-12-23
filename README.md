@@ -5,12 +5,14 @@
 |  |
 | ------- |
 | [0110-balanced-binary-tree](https://github.com/premdoba/Leetcode/tree/master/0110-balanced-binary-tree) |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/premdoba/Leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/premdoba/Leetcode/tree/master/0450-delete-node-in-a-bst) |
 | [1079-sum-of-root-to-leaf-binary-numbers](https://github.com/premdoba/Leetcode/tree/master/1079-sum-of-root-to-leaf-binary-numbers) |
 ## Binary Search Tree
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/premdoba/Leetcode/tree/master/0074-search-a-2d-matrix) |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/premdoba/Leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0275-h-index-ii](https://github.com/premdoba/Leetcode/tree/master/0275-h-index-ii) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/premdoba/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0367-valid-perfect-square](https://github.com/premdoba/Leetcode/tree/master/0367-valid-perfect-square) |
@@ -23,6 +25,7 @@
 |  |
 | ------- |
 | [0110-balanced-binary-tree](https://github.com/premdoba/Leetcode/tree/master/0110-balanced-binary-tree) |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/premdoba/Leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/premdoba/Leetcode/tree/master/0450-delete-node-in-a-bst) |
 | [1079-sum-of-root-to-leaf-binary-numbers](https://github.com/premdoba/Leetcode/tree/master/1079-sum-of-root-to-leaf-binary-numbers) |
 ## Array
@@ -114,6 +117,7 @@
 |  |
 | ------- |
 | [0110-balanced-binary-tree](https://github.com/premdoba/Leetcode/tree/master/0110-balanced-binary-tree) |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/premdoba/Leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [1079-sum-of-root-to-leaf-binary-numbers](https://github.com/premdoba/Leetcode/tree/master/1079-sum-of-root-to-leaf-binary-numbers) |
 ## Math
 |  |
@@ -293,4 +297,12 @@
 |  |
 | ------- |
 | [0686-repeated-string-match](https://github.com/premdoba/Leetcode/tree/master/0686-repeated-string-match) |
+## Binary Lifting
+|  |
+| ------- |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/premdoba/Leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Lowest Common Ancestor
+|  |
+| ------- |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/premdoba/Leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 <!---LeetCode Topics End-->
