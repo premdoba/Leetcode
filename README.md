@@ -54,6 +54,7 @@
 | [0275-h-index-ii](https://github.com/premdoba/Leetcode/tree/master/0275-h-index-ii) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/premdoba/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/premdoba/Leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0674-longest-continuous-increasing-subsequence](https://github.com/premdoba/Leetcode/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0882-peak-index-in-a-mountain-array](https://github.com/premdoba/Leetcode/tree/master/0882-peak-index-in-a-mountain-array) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/premdoba/Leetcode/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1256-rank-transform-of-an-array](https://github.com/premdoba/Leetcode/tree/master/1256-rank-transform-of-an-array) |
